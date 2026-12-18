@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "name": "Ridge sector",
+      "demand": 920,
+      "capacity": 1000,
+      "urgency": 5
+    },
+    {
+      "name": "Pine valley",
+      "demand": 760,
+      "capacity": 1000,
+      "urgency": 4
+    },
+    {
+      "name": "River bend",
+      "demand": 430,
+      "capacity": 800,
+      "urgency": 2
+    },
+    {
+      "name": "North slope",
+      "demand": 980,
+      "capacity": 1000,
+      "urgency": 5
+    },
+    {
+      "name": "Plantation edge",
+      "demand": 610,
+      "capacity": 750,
+      "urgency": 3
+    },
+    {
+      "name": "Village buffer",
+      "demand": 350,
+      "capacity": 500,
+      "urgency": 4
+    }
+  ]
+}
